@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DUMANI FILMS | Creative Film Production</title>
+<style>
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+  }
+
+  header {
+    background-color: #111;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header h1 {
+    font-size: 24px;
+    letter-spacing: 2px;
+  }
+
+  nav a {
+    color: #f2c94c;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  /* Hero Section */
+  .hero {
+    background: url("https://images.unsplash.com/photo-1526948128573-703ee1aeb6fa?auto=format&fit=crop&w=1200&q=60") center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero h2 {
+    font-size: 48px;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    font-size: 18px;
+    color: #f1f1f1;
+    max-width: 600px;
+  }
+
+  .hero .btn {
+    background-color: #f2c94c;
+    color: #000;
+    border: none;
+    padding: 14px 28px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .hero .btn:hover {
+    background-color: #fff;
+  }
+
+  section {
+    padding: 60px 40px;
+  }
+
+  h2 {
+    color: #f2c94c;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+  }
+
+  /* About Section */
+  #about {
+    background-color: #0b0b0b;
+    text-align: center;
+  }
+
+  #about p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  /* Services Section */
+  #services {
+    background-color: #111;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .service {
+    background-color: #1a1a1a;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .service img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .service h3 {
+    margin-top: 10px;
+    color: #f2c94c;
+  }
+
+  /* Portfolio Section */
+  #portfolio {
+    background-color: #0b0b0b;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+
+  /* Contact Section */
+  #contact {
+    background-color: #111;
+    text-align: center;
+  }
+
+  form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  input, textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+  }
+
+  input[type="submit"] {
+    background-color: #f2c94c;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  input[type="submit"]:hover {
+    background-color: #fff;
+  }
+
+  footer {
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>DUMANI FILMS</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<div class="hero">
+  <h2>We Tell Stories That Move</h2>
+  <p>From concept to screen — Dumani Films brings your vision to life with cinematic brilliance and storytelling passion.</p>
+  <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
+</div>
+
+<!-- About -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>Dumani Films is a creative film production company based in Uganda. We specialize in storytelling that connects — commercials, documentaries, music videos, and brand films. Our team of passionate filmmakers delivers visually stunning, emotionally engaging, and high-quality productions.</p>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="service">
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="Film Production">
+    <h3>Film Production</h3>
+    <p>Professional filming services for commercials, music videos, and documentaries.</p>
+  </div>
+  <div class="service">
+    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=60" alt="Post Production">
+    <h3>Post Production</h3>
+    <p>Editing, sound design, and color grading that give your story a cinematic edge.</p>
+  </div>
+  <div class="service">
+    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=60" alt="Photography">
+    <h3>Photography</h3>
+    <p>High-quality stills for branding, events, and behind-the-scenes storytelling.</p>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+  <h2>Our Portfolio</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Film 1">
+    <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?auto=format&fit=crop&w=800&q=60" alt="Film 2">
+    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=60" alt="Film 3">
+    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=60" alt="Film 4">
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Ready to start your project? Send us a message below.</p>
+  <form onsubmit="return submitForm(event)">
+    <input type="text" id="name" name="name" placeholder="Your Name" required />
+    <input type="email" id="email" name="email" placeholder="Your Email" required />
+    <textarea id="message" name="message" rows="5" placeholder="Your Message..." required></textarea>
+    <input type="submit" value="Send Message" />
+  </form>
+  <p id="response" style="margin-top:15px;color:#f2c94c;"></p>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Dumani Films | All Rights Reserved</p>
+</footer>
+
+<script>
+  // Show current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Simple fake form submission
+  function submitForm(event) {
+    event.preventDefault();
+    const name = document.getElementById('name').value;
+    document.getElementById('response').textContent = "Thank you, " + name + "! We’ll get back to you soon.";
+    event.target.reset();
+    return false;
+  }
+</script>
+
+</body>
+</html>
